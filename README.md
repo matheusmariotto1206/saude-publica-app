@@ -127,6 +127,13 @@ Apresenta informações sobre o projeto, incluindo:
 - Dados do desenvolvedor (nome, RM e foto)
 - Tecnologias utilizadas no desenvolvimento
 
+
+##📹 Demonstração em Vídeo
+
+   Assista ao vídeo demonstrando o funcionamento completo do aplicativo:
+   🎬 Clique aqui https://youtu.be/abH6Y0avQ3U
+    O vídeo apresenta todas as telas, transições e funcionalidades implementadas no Saúde Pública App.
+
 ## 🎯 Requisitos Atendidos
 
 Este projeto foi desenvolvido para atender os seguintes requisitos do checkpoint:
